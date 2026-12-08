@@ -52,7 +52,7 @@ export default function DashboardStats() {
             {/* TOTAL TRACKS */}
             <div className="stat-card stat-total">
                 <div className="stat-info">
-                    <h3>Total Tracks</h3>
+                    <h3>Total Track Observations</h3>
                     <p>{totalTracks}</p>
                     <span className="stat-subtitle">
 

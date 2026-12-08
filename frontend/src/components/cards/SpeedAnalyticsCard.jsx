@@ -13,7 +13,7 @@ export default function SpeedAnalyticsCard({analytics}) {
         >
             {/* HIGH-SPEED TRACKS */}
             <h2 >
-                High-Speed Tracks ({tracks.length})
+                High-Speed Track Observations ({tracks.length})
             </h2>
             {tracks.length === 0 ? (
                 <p>No high-speed tracks recorded.</p>

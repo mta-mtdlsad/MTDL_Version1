@@ -183,7 +183,7 @@ export default function TrackCreate() {
     }
 
     return (
-        <Card title="Create Track">
+        <Card title="Create Track Observation">
 
             <form onSubmit={handleSubmit}>
 

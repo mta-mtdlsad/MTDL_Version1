@@ -38,7 +38,7 @@ export default function TrackList() {
 
     return (
 
-        <Card title="All Tracks">
+        <Card title="All Track Observations">
 
             {/* loading */}
             {loading && (
